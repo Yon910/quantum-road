@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Quantum Road</title>
+<style>
+body{
+font-family: -apple-system;
+background:#f2f4ff;
+padding:20px;
+}
+h1{
+color:#1a237e;
+}
+.card{
+background:white;
+padding:15px;
+margin:10px 0;
+border-radius:12px;
+box-shadow:0 3px 6px rgba(0,0,0,0.1);
+}
+button{
+padding:10px;
+border:none;
+border-radius:8px;
+background:#3949ab;
+color:white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Quantum Road</h1>
+
+<div class="card">
+<h2>今日の勉強</h2>
+<label><input type="checkbox"> 線形代数 30分</label><br>
+<label><input type="checkbox"> 微分方程式 20分</label><br>
+<label><input type="checkbox"> 電磁気 2問</label><br>
+<label><input type="checkbox"> 量子力学 基礎</label>
+</div>
+
+<div class="card">
+<h2>電車モード（60分）</h2>
+20分 数学<br>
+20分 物理<br>
+20分 量子
+</div>
+
+<div class="card">
+<h2>院試トレーニング問題</h2>
+<p>Q. 固有値とは何か説明せよ。</p>
+<button onclick="showAnswer()">解説</button>
+<p id="answer" style="display:none;">
+行列Aに対して Ax = λx を満たすとき  
+λを固有値、xを固有ベクトルという。
+</p>
+</div>
+
+<script>
+function showAnswer(){
+document.getElementById("answer").style.display="block";
+}
+</script>
+
+</body>
+</html>
